@@ -22,7 +22,7 @@ def load_model():
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
     if not MODEL_PATH.exists():
-        raise fileNotFoundError("Model not found. Run download_model.py first.")
+        raise FileNotFoundError("Model not found. Run download_model.py first.")
 
     return SentenceTransformer(str(MODEL_PATH), local_files_only=True, device=device)
 
