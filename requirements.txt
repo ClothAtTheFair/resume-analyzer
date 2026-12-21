@@ -4,3 +4,4 @@ python-docx
 scikit-learn
 sentence-transformers
 numpy
+pylint
